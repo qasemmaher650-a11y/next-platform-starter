@@ -1,31 +1,66 @@
-# Next.js on Netlify Platform Starter
+"use client";
 
-[Live Demo](https://nextjs-platform-starter.netlify.app/)
+import Link from "next/link";
+import Image from "next/image";
+import { 
+  ArrowRight, 
+  Bitcoin, 
+  TrendingUp, 
+  Shield, 
+  Zap, 
+  ChefHat, 
+  Clock, 
+  Star, 
+  Truck,
+  Wallet,
+  QrCode,
+  ExternalLink,
+  DollarSign
+} from "lucide-react";
 
-A modern starter based on Next.js 16 (App Router), Tailwind, and [Netlify Core Primitives](https://docs.netlify.com/core/overview/#develop) (Edge Functions, Image CDN, Blob Store).
-
-In this site, Netlify Core Primitives are used both implictly for running Next.js features (e.g. Route Handlers, image optimization via `next/image`, and more) and also explicitly by the user code.
-
-Implicit usage means you're using any Next.js functionality and everything "just works" when deployed - all the plumbing is done for you. Explicit usage is framework-agnostic and typically provides more features than what Next.js exposes.
-
-## Deploying to Netlify
-
-Click the button below to deploy this template to your Netlify account.
-
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/netlify-templates/next-platform-starter)
-
-## Developing Locally
-
-1. Clone this repository, then run `npm install` in its root directory.
-
-2. For the starter to have full functionality locally (e.g. edge functions, blob store), please ensure you have an up-to-date version of Netlify CLI. Run:
-
-```
-npm install netlify-cli@latest -g
-```
-
-3. Link your local repository to the deployed Netlify site. This will ensure you're using the same runtime version for both local development and your deployed site.
-
+export default function Home() {
+  const featuredProducts = [
+    { 
+      name: "사토시 비빔밥", 
+      price: "14.9 USDT", 
+      desc: "전통 비빔밥의 현대적 재해석", 
+      tag: "베스트셀러",
+      image: "https://images.unsplash.com/photo-1553163147-621957516919?w=400&h=300&fit=crop"
+    },
+    { 
+      name: "비트코인 불고기 덮밥", 
+      price: "16.9 USDT", 
+      desc: "프리미엄 한우 불고기", 
+      tag: "추천",
+      image: "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=400&h=300&fit=crop"
+    },
+    { 
+      name: "비트코인 블루 피즈", 
+      price: "5.9 USDT", 
+      desc: "상쾌한 블루큐라소 음료", 
+      tag: "인기",
+      image: "https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=400&h=300&fit=crop"
+    },
+    { 
+      name: "이더리움 김치찌개", 
+      price: "12.9 USDT", 
+      desc: "전통 김치찌개", 
+      tag: "인기",
+      image: "https://images.unsplash.com/photo-1583224964978-2257b96070d3?w=400&h=300&fit=crop"
+    },
+    { 
+      name: "도지코인 라면", 
+      price: "8.9 USDT", 
+      desc: "매콤한 라면", 
+      tag: "추천",
+      image: "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400&h=300&fit=crop"
+    },
+    { 
+      name: "리플 만두", 
+      price: "10.9 USDT", 
+      desc: "수제 만두", 
+      tag: "베스트셀러",
+     
 ```
 netlify link
 ```
